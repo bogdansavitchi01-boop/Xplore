@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Xplore - Agenție de turism</title>
+
+    <link rel="icon" href="../images/favicon.png" />
+    <script src="../js/main.js" defer></script>
+       <script src="../js/plan.js" defer></script>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+
+    <header id="header">
+
+        <div class="container">
+
+            <a href="../index.html">
+
+                <img class="header-logo" src="../images/logo.png" />
+
+            </a>
+
+            <nav>
+
+                <a href="">Destinații</a>
+
+                <a href="plan.html">Planifică călătoria</a>
+
+                <a href="contacte.html">Contacte</a>
+
+            </nav>
+
+            <div class="search-bar">
+
+                <input type="text" placeholder="Caută călătoria">
+                <label> <i class="fa-solid fa-magnifying-glass search-icon"></i> </label>
+            </div>
+
+            <i onclick="mobileMenu()" id="hamburger" class="fa-solid fa-bars"></i>
+
+
+        </div>
+
+    </header>
+
+    <main>
+
+
+        <section>
+            <div class="container">
+
+                <h3 class="sub-title center">Planifică o călătorie</h3>
+
+                <h1 class="section-title center"> Vacanța de vis e aproape</h1>
+
+                <div class="row reverse">
+                    <div class="col-40">
+                        <div class="plan-form" data-aos="fade-zoom-in">
+                            <h3>Povestește-ne despre călătoria ta</h3>
+                            <form id="calatorie-form">
+                                <input name="nume" type="text" placeholder="Nume Prenume" required />
+                                <input name="email" type="email" placeholder="Email" required />
+                                <select name="tara" required>
+                                    <option disabled selected>Destinații</option>
+                                    <option>Austria</option>
+                                    <option>Albania</option>
+                                    <option>Republica Cehă</option>
+                                    <option>Germania</option>
+                                    <option>România</option>
+                                    <option>Turcia</option>
+                                </select>
+                                <input type="submit" value="Transmite">
+                            </form>
+                        </div>
+
+                    </div>
+                    <div class="col-60 col-avion">
+                        <img src="../images/plane.png" data-aos="fade-left" class="plane-img">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section>
+
+            <div class="container">
+
+
+                <div class="outro" data-aos="fade-zoom-in">
+
+
+                    <div class="outro-video">
+                        <video src="../videos/travel.mp4" autoplay muted loop> </video>
+                    </div>
+
+                    <div class="outro-text">
+                        <h1 class="section-title">Bucură-te de vacanță</h1>
+                        <div class="outro-items">
+                            <div class="outro-item">
+                                <h2>15+</h2>
+                                <p>Ani de experiență</p>
+                            </div>
+                            <div class="outro-item">
+                                <h2>200+</h2>
+                                <p>Destinații</p>
+                            </div>
+                            <div class="outro-item">
+                                <h2>30.000+</h2>
+                                <p>Clienți mulțumiți</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3 class="center"> Xplore</h3>
+            <p class="center">Dezvoltat de Bogdan Savițchi</p>
+        </div>
+    </footer>
+    <style>
+      
+    </style>
+
+</body>
+
+</html>

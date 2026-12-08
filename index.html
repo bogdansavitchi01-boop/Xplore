@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Xplore - Agenție de turism</title>
+
+    <link rel="icon" href="images/favicon.png" />
+    <script src="js/main.js" defer></script>
+    <script src="js/plan.js" defer></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+
+    <header id="header">
+
+        <div class="container">
+
+            <a href="index.html">
+
+                <img class="header-logo" src="images/logo.png" />
+
+            </a>
+
+            <nav>
+
+                <a href="">Destinații</a>
+
+                <a href="pages/plan.html">Planifică călătoria</a>
+
+                <a href="pages/contacte.html">Contacte</a>
+
+            </nav>
+
+            <div class="search-bar">
+
+                <input type="text" placeholder="Caută călătoria">
+                <label> <i class="fa-solid fa-magnifying-glass search-icon"></i> </label>
+            </div>
+
+            <i onclick="mobileMenu()" id="hamburger" class="fa-solid fa-bars"></i>
+
+
+        </div>
+
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-60" data-aos="fade-zoom-in" data-aos-delay="300">
+                        <p class="hero-tag">Explorează lumea</p>
+                        <h1 class="hero-title">Călătorii care schimbă viața!</h1>
+
+                        <p>
+                            Misiunea noastră la Xplore este de a transforma fiecare călătorie
+                            într-o experiență memorabilă. Ne dedicăm
+                            descoperirii celor mai frumoase destinații,
+                            oferind itinerarii personalizate, sfaturi de călătorie
+                            și inspirație pentru aventurierii moderni.
+                        </p>
+
+                        <a href="pages/plan.html" class="btn">
+                            Planifică călătoria <i class="fa-solid fa-plane-departure"></i>
+                        </a>
+
+                        <a href="pages/contacte.html" class="btn">
+                            Contactează-ne <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+
+                    <div class="col-40" data-aos="fade-zoom-in">
+                        <img class="hero-img" src="images/tourist.webp" />
+                    </div>
+
+                </div>
+                <div class="hero-cards">
+
+                    <div class="hero-card" data-aos="fade-up" >
+                        <i class="fa-solid fa-earth-americas"></i>
+                        <h2>Multe alegeri</h2>
+
+                        <p>Mai mult de 200 de destinații disponibile</p>
+                    </div>
+
+                    <div class="hero-card"  data-aos="fade-up" data-aos-delay="300">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <h2>Cel mai bun ghid turistic</h2>
+
+                        <p>Ghid turistic cu 15 ani de experiență</p>
+                    </div>
+
+                    <div class="hero-card"  data-aos="fade-up" data-aos-delay="600">
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        <h2>Rezervare rapidă</h2>
+
+                        <p>Rezervare biletelor rapidă și simplă</p>
+                    </div>
+
+                    <div class="hero-card"  data-aos="fade-up" data-aos-delay="900">
+                        <i class="fa-solid fa-award"></i>
+                        <h2>Cele mai bune recenzi</h2>
+
+                        <p>Top recezii în ultimii 15 ani</p>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+
+        <section>
+            <div class="container">
+                <h3 class="sub-title  center">Top destinații</h3>
+                <h1 class="section-title center">Explorează destinațiile de Top</h1>
+                <div class="destinations" data-aos="fade-zoom-in">
+
+                    <div class="destination">
+                        <a href="">
+                            <img class="destination-img" src="./images/vienna.webp" />
+                            <h1>Bucură-te de frumusețea Vienei</h1>
+                        </a>
+                        <h3 class="sub-title">Viena, Austria</h3>
+                        <div class="rating"><i class="fa-solid fa-star"></i>4.8</div>
+                    </div>
+                    <div class="destination">
+                        <a href="">
+                            <img class="destination-img" src="./images/prague.jpg" />
+                            <h1>Inima Republicii Cehe</h1>
+                        </a>
+                        <h3 class="sub-title">Praga, Republica Cehă</h3>
+                        <div class="rating"><i class="fa-solid fa-star"></i>4.7</div>
+                    </div>
+                    <div class="destination">
+                        <a href="">
+                            <img class="destination-img" src="./images/kemer.jpg" />
+                            <h1>Ia o pauză în mijlocul naturii</h1>
+                        </a>
+                        <h3 class="sub-title">Kemer, Turcia</h3>
+                        <div class="rating"><i class="fa-solid fa-star"></i>4.9</div>
+                    </div>
+                    <div class="destination">
+                        <a href="">
+                            <img class="destination-img" src="./images/greece.webp" />
+                            <h1>Vizitează faimoasa insulă Santorini</h1>
+                        </a>
+                        <h3 class="sub-title">Santorini, Grecia</h3>
+                        <div class="rating"><i class="fa-solid fa-star"></i>4.7</div>
+                    </div>
+
+                    <div class="destination">
+                        <a href="">
+                            <img class="destination-img" src="./images/rome.webp" />
+                            <h1>Vezi istoria cu ochii tăi</h1>
+                        </a>
+                        <h3 class="sub-title">Rome, Italia</h3>
+                        <div class="rating"><i class="fa-solid fa-star"></i>4.5</div>
+                    </div>
+
+                    <div class="destination">
+                        <a href="">
+                            <img class="destination-img" src="./images/bukovel.jpeg" />
+                            <h1>O gură de aer proaspăt</h1>
+                        </a>
+                        <h3 class="sub-title">Bukovel, Ucraina</h3>
+                        <div class="rating"><i class="fa-solid fa-star"></i>4.9</div>
+
+                    </div>
+
+                </div>
+
+        </section>
+
+        <section>
+
+            <div class="container">
+
+
+                <div class="outro" data-aos="fade-zoom-in">
+
+
+                    <div class="outro-video">
+                        <video src="videos/travel.mp4" autoplay muted loop></video>
+                    </div>
+
+                    <div class="outro-text">
+                        <h1 class="section-title">Bucură-te de vacanță</h1>
+                        <div class="outro-items">
+                            <div class="outro-item">
+                                <h2>15+</h2>
+                                <p>Ani de experiență</p>
+                            </div>
+                            <div class="outro-item">
+                                <h2>200+</h2>
+                                <p>Destinații</p>
+                            </div>
+                            <div class="outro-item">
+                                <h2>30.000+</h2>
+                                <p>Clienți mulțumiți</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3 class="center"> Xplore</h3>
+            <p class="center">Dezvoltat de Bogdan Savițchi</p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

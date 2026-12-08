@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Xplore - Agenție de turism</title>
+
+    <link rel="icon" href="../images/favicon.png" />
+    <script src="../js/main.js" defer></script>
+    <script src="../js/plan.js" defer></script>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+
+    <header id="header">
+
+        <div class="container">
+
+            <a href="../index.html">
+
+                <img class="header-logo" src="../images/logo.png" />
+
+            </a>
+
+            <nav>
+
+                <a href="">Destinații</a>
+
+                <a href="plan.html">Planifică călătoria</a>
+
+                <a href="contacte.html">Contacte</a>
+
+            </nav>
+
+            <div class="search-bar">
+
+                <input type="text" placeholder="Caută călătoria">
+                <label> <i class="fa-solid fa-magnifying-glass search-icon"></i> </label>
+            </div>
+
+            <i onclick="mobileMenu()" id="hamburger" class="fa-solid fa-bars"></i>
+
+
+        </div>
+
+    </header>
+
+    <main>
+        <section class="contact-page">
+            <div class="container">
+                <h3 class="sub-title center">Suntem aici pentru tine</h3>
+                <h1 class="section-title center">Contactează Xplore</h1>
+
+                <div class="contact-layout">
+                    <div class="contact-info" data-aos="fade-right">
+                        <img class="contact-image" src="../images/contact.webp" alt="Agent de turism Xplore">
+
+                        <div class="contact-cards">
+                            <a class="contact-card" href="tel:+373000000">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <h3>Telefon</h3>
+                                    <p>+373 000 000</p>
+                                </div>
+                            </a>
+
+                            <a class="contact-card" href="mailto:xplore@exemplu.com">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p>xplore@exemplu.com</p>
+                                </div>
+                            </a>
+
+                            <a class="contact-card" href="https://www.google.com/maps/search/?api=1&query=Str.+Studentilor+9%2F11,+Chisinau,+Moldova" target="_blank" rel="noopener">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <h3>Adresă</h3>
+                                    <p>Str. Studentilor 9/11, mun. Chișinău, Moldova</p>
+                                </div>
+                            </a>
+
+                            <div class="contact-card">
+                                <i class="fa-solid fa-clock"></i>
+                                <div>
+                                    <h3>Program</h3>
+                                    <p>Lu-Sa: 09:00 - 17:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form" data-aos="fade-left">
+                        <h2>Trimite-ne un mesaj</h2>
+                        <form id="contact-form">
+                            <input type="text" name="nume" placeholder="Nume Prenume" required>
+                            <input type="email" name="email" placeholder="Email" required>
+                            <input type="tel" name="telefon" placeholder="Număr de telefon">
+                            <textarea name="mesaj" rows="5" placeholder="Cu ce te putem ajuta?" required></textarea>
+                            <input class="btn" type="submit" value="Trimite mesajul">
+                        </form>
+                        <iframe
+                            class="contact-map"
+                            title="Locația Xplore pe Google Maps"
+                            src="https://www.google.com/maps?q=Str.+Studentilor+9%2F11,+Chisinau,+Moldova&output=embed"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+
+            <div class="container">
+
+
+                <div class="outro" data-aos="fade-zoom-in">
+
+
+                    <div class="outro-video">
+                        <video src="../videos/travel.mp4" autoplay muted loop> </video>
+                    </div>
+
+                    <div class="outro-text">
+                        <h1 class="section-title">Bucură-te de vacanță</h1>
+                        <div class="outro-items">
+                            <div class="outro-item">
+                                <h2>15+</h2>
+                                <p>Ani de experiență</p>
+                            </div>
+                            <div class="outro-item">
+                                <h2>200+</h2>
+                                <p>Destinații</p>
+                            </div>
+                            <div class="outro-item">
+                                <h2>30.000+</h2>
+                                <p>Clienți mulțumiți</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3 class="center"> Xplore</h3>
+            <p class="center">Dezvoltat de Bogdan Savițchi</p>
+        </div>
+    </footer>
+    <style>
+
+    </style>
+
+</body>
+
+</html>
