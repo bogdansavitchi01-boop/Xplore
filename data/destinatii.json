@@ -1,0 +1,50 @@
+[
+  {
+    "id": "viena",
+    "nume": "Bucură-te de frumusețea Vienei",
+    "tara": "Austria",
+    "oras": "Viena",
+    "rating": 4.8,
+    "descriere": "Descoperă palatele imperiale, cafenelele elegante și muzica clasică din capitala Austriei. Viena îmbină istoria bogată cu o atmosferă modernă și primitoare."
+  },
+  {
+    "id": "praga",
+    "nume": "Inima Republicii Cehe",
+    "tara": "Republica Cehă",
+    "oras": "Praga",
+    "rating": 4.7,
+    "descriere": "Plimbă-te pe străzile pietruite ale orașului vechi, traversează Podul Carol și bucură-te de arhitectura de poveste a Pragăi."
+  },
+  {
+    "id": "kemer",
+    "nume": "Ia o pauză în mijlocul naturii",
+    "tara": "Turcia",
+    "oras": "Kemer",
+    "rating": 4.9,
+    "descriere": "Relaxează-te pe litoralul Mediteranei, între munți verzi și ape limpezi. Kemer este locul potrivit pentru odihnă și aventuri în natură."
+  },
+  {
+    "id": "santorini",
+    "nume": "Vizitează faimoasa insulă Santorini",
+    "tara": "Grecia",
+    "oras": "Santorini",
+    "rating": 4.7,
+    "descriere": "Explorează satele albe de pe stânci, plajele vulcanice și apusurile spectaculoase ale insulei Santorini."
+  },
+  {
+    "id": "roma",
+    "nume": "Vezi istoria cu ochii tăi",
+    "tara": "Italia",
+    "oras": "Roma",
+    "rating": 4.5,
+    "descriere": "Roma te așteaptă cu Colosseumul, piețe pline de viață și preparate italiene autentice. Istoria orașului se descoperă la fiecare pas."
+  },
+  {
+    "id": "bukovel",
+    "nume": "O gură de aer proaspăt",
+    "tara": "Ucraina",
+    "oras": "Bukovel",
+    "rating": 4.9,
+    "descriere": "Bucură-te de aerul curat al munților Carpați. Bukovel oferă peisaje frumoase și activități în aer liber în toate anotimpurile."
+  }
+]

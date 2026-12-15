@@ -33,7 +33,7 @@
 
             <nav>
 
-                <a href="">Destinații</a>
+                <a href="pages/destinatii.html">Destinații</a>
 
                 <a href="pages/plan.html">Planifică călătoria</a>
 
@@ -41,11 +41,7 @@
 
             </nav>
 
-            <div class="search-bar">
-
-                <input type="text" placeholder="Caută călătoria">
-                <label> <i class="fa-solid fa-magnifying-glass search-icon"></i> </label>
-            </div>
+            <form class="search-bar" action="pages/destinatii.html" method="get"><input name="q" type="search" placeholder="Caută destinații" aria-label="Caută destinații"><button class="search-button" aria-label="Caută"><i class="fa-solid fa-magnifying-glass"></i></button></form>
 
             <i onclick="mobileMenu()" id="hamburger" class="fa-solid fa-bars"></i>
 
@@ -131,7 +127,7 @@
                 <div class="destinations" data-aos="fade-zoom-in">
 
                     <div class="destination">
-                        <a href="">
+                        <a href="pages/destinatie.html?id=viena">
                             <img class="destination-img" src="./images/vienna.webp" />
                             <h1>Bucură-te de frumusețea Vienei</h1>
                         </a>
@@ -139,7 +135,7 @@
                         <div class="rating"><i class="fa-solid fa-star"></i>4.8</div>
                     </div>
                     <div class="destination">
-                        <a href="">
+                        <a href="pages/destinatie.html?id=praga">
                             <img class="destination-img" src="./images/prague.jpg" />
                             <h1>Inima Republicii Cehe</h1>
                         </a>
@@ -147,7 +143,7 @@
                         <div class="rating"><i class="fa-solid fa-star"></i>4.7</div>
                     </div>
                     <div class="destination">
-                        <a href="">
+                        <a href="pages/destinatie.html?id=kemer">
                             <img class="destination-img" src="./images/kemer.jpg" />
                             <h1>Ia o pauză în mijlocul naturii</h1>
                         </a>
@@ -155,7 +151,7 @@
                         <div class="rating"><i class="fa-solid fa-star"></i>4.9</div>
                     </div>
                     <div class="destination">
-                        <a href="">
+                        <a href="pages/destinatie.html?id=santorini">
                             <img class="destination-img" src="./images/greece.webp" />
                             <h1>Vizitează faimoasa insulă Santorini</h1>
                         </a>
@@ -164,7 +160,7 @@
                     </div>
 
                     <div class="destination">
-                        <a href="">
+                        <a href="pages/destinatie.html?id=roma">
                             <img class="destination-img" src="./images/rome.webp" />
                             <h1>Vezi istoria cu ochii tăi</h1>
                         </a>
@@ -173,7 +169,7 @@
                     </div>
 
                     <div class="destination">
-                        <a href="">
+                        <a href="pages/destinatie.html?id=bukovel">
                             <img class="destination-img" src="./images/bukovel.jpeg" />
                             <h1>O gură de aer proaspăt</h1>
                         </a>
@@ -184,6 +180,7 @@
 
                 </div>
 
+                <p class="center"><a class="btn" href="pages/destinatii.html">Vezi toate destinațiile</a></p>
         </section>
 
         <section>
@@ -241,3 +238,4 @@
 </body>
 
 </html>
+

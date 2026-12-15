@@ -706,3 +706,95 @@ a.contact-card:hover {
         height: 220px;
     }
 }
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    width: 250px;
+}
+
+.search-button {
+    border: 0;
+    background: transparent;
+    color: #152432;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-left: -38px;
+    padding: 8px;
+}
+
+.destination-card h2 {
+    font-size: 1.25rem;
+}
+
+.stars {
+    color: #e6a800;
+    letter-spacing: 2px;
+}
+
+.rating span:not(.stars) {
+    margin-left: 5px;
+}
+
+.empty-results {
+    width: 100%;
+    text-align: center;
+    padding: 30px;
+    background: #feebed;
+    border-radius: 20px;
+}
+
+.back-link {
+    color: #5d63b6;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.detail-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background: #feebed;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.detail-image {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.detail-copy {
+    padding: 30px 40px 30px 0;
+}
+
+.detail-copy h2 {
+    font-size: 1.2rem;
+}
+
+@media (max-width: 800px) {
+    .detail-card { grid-template-columns: 1fr; gap: 0; }
+    .detail-image { height: 280px; }
+    .detail-copy { padding: 25px; }
+}
+
+/* Pe ecranele mici, bara de căutare face parte din meniul hamburger. */
+@media (max-width: 1100px) {
+    header .search-bar {
+        display: none;
+    }
+
+    header.mobile .search-bar {
+        display: flex;
+        width: min(100%, 320px);
+        margin: 20px auto;
+    }
+
+    header.mobile .search-bar input {
+        width: 100%;
+    }
+}

@@ -1,4 +1,4 @@
-AOS.init();
+if (window.AOS) AOS.init();
 function mobileMenu() {
     var x = document.getElementById("header");
 
@@ -13,3 +13,4 @@ if (contactForm) {
         contactForm.reset();
     });
 }
+
